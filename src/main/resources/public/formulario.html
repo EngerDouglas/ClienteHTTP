@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Práctica 1 - Cliente HTTP</title>
+</head>
+<body>
+<h1>Formulario</h1>
+<form action="/envio" method="POST">
+    <div>
+        <label for="asignatura">asignatura</label>
+        <input
+                type="text"
+                id="asignatura"
+                name="asignatura"
+                placeholder="asignatura"
+                required>
+    </div>
+    <br>
+    <div>
+        <label for="matricula">Matrícula:</label>
+        <input
+                type="text"
+                id="matricula"
+                name="matricula"
+                required>
+    </div>
+    <br>
+    <div>
+        <label for="practica1">practica1:</label>
+        <input
+                type="number"
+                id="practica1"
+                name="practica1"
+                required>
+    </div>
+    <br>
+    <button type="submit">
+        enviar
+    </button>
+</form>
+<hr>
+</body>
+</html>
